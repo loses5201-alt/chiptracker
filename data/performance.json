@@ -1,12 +1,12 @@
 {
  "status": "ok",
- "generated_at": "2026-12-02T15:10:29+08:00",
- "snapshot_days": 125,
+ "generated_at": "2026-12-02T19:59:38+08:00",
+ "snapshot_days": 126,
  "date_range": [
   "20260529",
-  "20261201"
+  "20261202"
  ],
- "recommendations_seen": 4971,
+ "recommendations_seen": 5011,
  "windows": [
   5,
   10,

@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-02T15:07:39+08:00",
- "trading_date": "20261201",
+ "updated_at": "2026-12-02T19:57:37+08:00",
+ "trading_date": "20261202",
  "quarter_end": false,
  "universe": 120,
  "shown": 40,
  "market_split": {
-  "twse": 38,
-  "tpex": 2
+  "twse": 39,
+  "tpex": 1
  },
  "sources": {
   "twse": true,
@@ -44,46 +44,46 @@
   "生技新藥": 8.97
  },
  "topic_heat": {
-  "記憶體": 11,
-  "AI伺服器": 8,
+  "記憶體": 12,
+  "AI伺服器": 11,
   "晶圓代工": 2,
   "IC設計": 0,
   "CoWoS先進封裝": 1,
-  "矽光子CPO": 2,
+  "矽光子CPO": 1,
   "散熱": 1,
   "機器人": 24,
-  "重電綠能": 2,
-  "軍工航太": 0,
-  "PCB": 10,
+  "重電綠能": 3,
+  "軍工航太": 1,
+  "PCB": 12,
   "矽智財IP": 2,
   "被動元件": 4,
   "蘋果供應鏈": 0,
-  "低軌衛星": 52,
+  "低軌衛星": 61,
   "航運": 0,
   "營建資產": 9,
-  "金融": 1,
-  "網通": 2,
+  "金融": 3,
+  "網通": 4,
   "綠能": 0,
   "塑化": 0,
-  "鋼鐵": 1,
+  "鋼鐵": 2,
   "生技新藥": 3
  },
- "yahoo_ok": 298,
+ "yahoo_ok": 293,
  "market_pulse": {
-  "advancers": 1504,
-  "decliners": 582,
-  "unchanged": 177,
-  "breadth_pct": 72.1,
-  "inst_foreign": 17.6,
-  "inst_trust": 245.8,
-  "inst_dealer": 2.0,
-  "inst_total": 265.4,
+  "advancers": 1072,
+  "decliners": 1010,
+  "unchanged": 174,
+  "breadth_pct": 51.5,
+  "inst_foreign": -2.7,
+  "inst_trust": 49.1,
+  "inst_dealer": -56.9,
+  "inst_total": -10.5,
   "margin_chg_lots": -4537.0,
   "margin_up_count": 884,
   "hot_topics": [
    {
     "name": "低軌衛星",
-    "heat": 52,
+    "heat": 61,
     "mom": 16.2
    },
    {
@@ -93,11 +93,11 @@
    },
    {
     "name": "PCB",
-    "heat": 10,
+    "heat": 12,
     "mom": 20.7
    }
   ],
-  "mood": "tailwind",
-  "mood_text": "順風"
+  "mood": "neutral",
+  "mood_text": "中性"
  }
 }

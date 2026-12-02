@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T15:07:39+08:00",
+ "updated": "2026-12-02T19:57:37+08:00",
  "margin": [
   {
    "date": "20261118",
@@ -64,12 +64,6 @@
  ],
  "inst": [
   {
-   "date": "20261118",
-   "foreign_yi": -765.6,
-   "trust_yi": 166.1,
-   "dealer_yi": -42.0
-  },
-  {
    "date": "20261119",
    "foreign_yi": -243.1,
    "trust_yi": 43.9,
@@ -122,6 +116,12 @@
    "foreign_yi": 17.6,
    "trust_yi": 245.8,
    "dealer_yi": 2.0
+  },
+  {
+   "date": "20261202",
+   "foreign_yi": -2.7,
+   "trust_yi": 49.1,
+   "dealer_yi": -56.9
   }
  ]
 }
