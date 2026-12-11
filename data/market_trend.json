@@ -1,12 +1,6 @@
 {
- "updated": "2026-12-10T12:27:21+08:00",
+ "updated": "2026-12-11T10:49:32+08:00",
  "margin": [
-  {
-   "date": "20261126",
-   "margin_lots": 8826430.0,
-   "short_lots": 173621.0,
-   "margin_yi": 4344.8
-  },
   {
    "date": "20261127",
    "margin_lots": 8724920.0,
@@ -60,15 +54,15 @@
    "margin_lots": 8506405.0,
    "short_lots": 187298.0,
    "margin_yi": 4292.0
+  },
+  {
+   "date": "20261210",
+   "margin_lots": 8530749.0,
+   "short_lots": 198538.0,
+   "margin_yi": 4334.0
   }
  ],
  "inst": [
-  {
-   "date": "20261126",
-   "foreign_yi": -491.8,
-   "trust_yi": 212.1,
-   "dealer_yi": 128.7
-  },
   {
    "date": "20261127",
    "foreign_yi": -296.3,
@@ -122,6 +116,12 @@
    "foreign_yi": -357.3,
    "trust_yi": 21.5,
    "dealer_yi": -17.6
+  },
+  {
+   "date": "20261210",
+   "foreign_yi": -83.0,
+   "trust_yi": 18.4,
+   "dealer_yi": -4.6
   }
  ]
 }
