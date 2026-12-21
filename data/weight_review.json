@@ -1,61 +1,61 @@
 {
  "status": "ok",
- "generated_at": "2026-12-19T02:19:44+08:00",
+ "generated_at": "2026-12-22T03:20:45+08:00",
  "sample": 40,
  "factors": [
   {
    "key": "s1",
    "name": "法人",
    "weight": 22,
-   "mean": 21.27,
-   "fill_pct": 96.7,
-   "discrim": 7.9,
-   "corr_total": 0.101
+   "mean": 19.98,
+   "fill_pct": 90.8,
+   "discrim": 12.2,
+   "corr_total": 0.245
   },
   {
    "key": "s2",
    "name": "融資",
    "weight": 8,
-   "mean": 5.67,
-   "fill_pct": 70.9,
-   "discrim": 25.7,
-   "corr_total": 0.133
+   "mean": 5.33,
+   "fill_pct": 66.6,
+   "discrim": 23.4,
+   "corr_total": -0.043
   },
   {
    "key": "s3",
    "name": "基本面",
    "weight": 20,
-   "mean": 16.31,
-   "fill_pct": 81.5,
-   "discrim": 16.6,
-   "corr_total": 0.099
+   "mean": 16.55,
+   "fill_pct": 82.8,
+   "discrim": 16.3,
+   "corr_total": -0.026
   },
   {
    "key": "s4",
    "name": "國際",
    "weight": 20,
-   "mean": 16.75,
-   "fill_pct": 83.8,
-   "discrim": 24.7,
-   "corr_total": 0.456
+   "mean": 18.8,
+   "fill_pct": 94.0,
+   "discrim": 18.0,
+   "corr_total": 0.373
   },
   {
    "key": "s5",
    "name": "題材",
    "weight": 15,
-   "mean": 6.0,
-   "fill_pct": 40.0,
-   "discrim": 0.0,
-   "corr_total": null
+   "mean": 10.83,
+   "fill_pct": 72.2,
+   "discrim": 22.6,
+   "corr_total": 0.509
   },
   {
    "key": "s6",
    "name": "動能",
    "weight": 15,
-   "mean": 11.68,
-   "fill_pct": 77.8,
-   "discrim": 23.5,
-   "corr_total": 0.196
+   "mean": 10.45,
+   "fill_pct": 69.7,
+   "discrim": 28.0,
+   "corr_total": 0.378
   }
  ],
  "note": "基於今日入選股。fill%=平均佔滿分比、區分度=分數離散程度(高=在拉開排名)、corr=與總分相關。權重是否該調,需對照回測『面向預測力』累積後判斷:高權重但低預測力→考慮降;低權重但高預測力→考慮升。"
