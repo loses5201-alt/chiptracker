@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T00:56:10+08:00",
+ "updated_at": "2026-12-26T03:26:38+08:00",
  "trading_date": "20261224",
  "quarter_end": true,
  "universe": 120,
@@ -16,8 +16,8 @@
   "overseas": true,
   "news": true,
   "history": true,
-  "tdcc": false,
-  "futures": true
+  "tdcc": true,
+  "futures": false
  },
  "topic_momentum": {
   "記憶體": -6.89,
@@ -44,31 +44,31 @@
   "生技新藥": -2.11
  },
  "topic_heat": {
-  "記憶體": 0,
-  "AI伺服器": 29,
+  "記憶體": 4,
+  "AI伺服器": 25,
   "晶圓代工": 3,
   "IC設計": 0,
   "CoWoS先進封裝": 3,
   "矽光子CPO": 2,
-  "散熱": 9,
-  "機器人": 26,
+  "散熱": 8,
+  "機器人": 25,
   "重電綠能": 0,
   "軍工航太": 4,
-  "PCB": 0,
-  "矽智財IP": 1,
+  "PCB": 7,
+  "矽智財IP": 2,
   "被動元件": 0,
   "蘋果供應鏈": 0,
-  "低軌衛星": 21,
+  "低軌衛星": 22,
   "航運": 0,
   "營建資產": 2,
   "金融": 0,
-  "網通": 3,
+  "網通": 2,
   "綠能": 0,
   "塑化": 0,
   "鋼鐵": 0,
   "生技新藥": 6
  },
- "yahoo_ok": 304,
+ "yahoo_ok": 305,
  "market_pulse": {
   "advancers": 1353,
   "decliners": 666,
@@ -83,17 +83,17 @@
   "hot_topics": [
    {
     "name": "AI伺服器",
-    "heat": 29,
+    "heat": 25,
     "mom": 3.1
    },
    {
     "name": "機器人",
-    "heat": 26,
+    "heat": 25,
     "mom": 2.2
    },
    {
     "name": "低軌衛星",
-    "heat": 21,
+    "heat": 22,
     "mom": 3.3
    }
   ],
