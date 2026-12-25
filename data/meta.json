@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T03:39:08+08:00",
+ "updated_at": "2026-12-26T00:56:10+08:00",
  "trading_date": "20261224",
  "quarter_end": true,
  "universe": 120,
@@ -16,23 +16,23 @@
   "overseas": true,
   "news": true,
   "history": true,
-  "tdcc": true,
+  "tdcc": false,
   "futures": true
  },
  "topic_momentum": {
-  "記憶體": -5.61,
+  "記憶體": -6.89,
   "AI伺服器": 3.08,
   "晶圓代工": -4.57,
   "IC設計": 0.26,
   "CoWoS先進封裝": -5.04,
   "矽光子CPO": -10.01,
   "散熱": -2.51,
-  "機器人": 2.75,
+  "機器人": 2.16,
   "重電綠能": 1.08,
   "軍工航太": 7.38,
-  "PCB": -2.21,
+  "PCB": -6.23,
   "矽智財IP": -9.17,
-  "被動元件": 0.76,
+  "被動元件": -0.94,
   "蘋果供應鏈": 5.15,
   "低軌衛星": 3.33,
   "航運": 2.08,
@@ -44,60 +44,60 @@
   "生技新藥": -2.11
  },
  "topic_heat": {
-  "記憶體": 9,
-  "AI伺服器": 30,
-  "晶圓代工": 4,
-  "IC設計": 1,
-  "CoWoS先進封裝": 2,
+  "記憶體": 0,
+  "AI伺服器": 29,
+  "晶圓代工": 3,
+  "IC設計": 0,
+  "CoWoS先進封裝": 3,
   "矽光子CPO": 2,
-  "散熱": 6,
-  "機器人": 27,
+  "散熱": 9,
+  "機器人": 26,
   "重電綠能": 0,
   "軍工航太": 4,
-  "PCB": 16,
+  "PCB": 0,
   "矽智財IP": 1,
   "被動元件": 0,
   "蘋果供應鏈": 0,
-  "低軌衛星": 27,
+  "低軌衛星": 21,
   "航運": 0,
-  "營建資產": 1,
-  "金融": 1,
-  "網通": 2,
+  "營建資產": 2,
+  "金融": 0,
+  "網通": 3,
   "綠能": 0,
   "塑化": 0,
-  "鋼鐵": 1,
-  "生技新藥": 7
+  "鋼鐵": 0,
+  "生技新藥": 6
  },
- "yahoo_ok": 310,
+ "yahoo_ok": 304,
  "market_pulse": {
-  "advancers": 721,
-  "decliners": 1355,
-  "unchanged": 171,
-  "breadth_pct": 34.7,
+  "advancers": 1353,
+  "decliners": 666,
+  "unchanged": 232,
+  "breadth_pct": 67.0,
   "inst_foreign": 253.0,
   "inst_trust": -49.9,
   "inst_dealer": 20.7,
   "inst_total": 223.8,
-  "margin_chg_lots": 63236.0,
-  "margin_up_count": 803,
+  "margin_chg_lots": -17307.0,
+  "margin_up_count": 847,
   "hot_topics": [
    {
     "name": "AI伺服器",
-    "heat": 30,
+    "heat": 29,
     "mom": 3.1
    },
    {
-    "name": "低軌衛星",
-    "heat": 27,
-    "mom": 3.3
+    "name": "機器人",
+    "heat": 26,
+    "mom": 2.2
    },
    {
-    "name": "機器人",
-    "heat": 27,
-    "mom": 2.8
+    "name": "低軌衛星",
+    "heat": 21,
+    "mom": 3.3
    }
   ],
-  "mood": "neutral",
-  "mood_text": "中性"
+  "mood": "tailwind",
+  "mood_text": "順風"
  }
 }
