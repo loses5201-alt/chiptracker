@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "generated_at": "2027-01-01T01:30:26+08:00",
+ "generated_at": "2027-01-01T04:42:48+08:00",
  "sample": 40,
  "factors": [
   {
@@ -19,7 +19,7 @@
    "mean": 6.33,
    "fill_pct": 79.1,
    "discrim": 21.9,
-   "corr_total": 0.006
+   "corr_total": 0.002
   },
   {
    "key": "s3",
@@ -28,25 +28,25 @@
    "mean": 16.29,
    "fill_pct": 81.4,
    "discrim": 13.3,
-   "corr_total": 0.034
+   "corr_total": 0.013
   },
   {
    "key": "s4",
    "name": "國際",
    "weight": 20,
-   "mean": 7.67,
-   "fill_pct": 38.4,
-   "discrim": 10.0,
-   "corr_total": 0.27
+   "mean": 7.8,
+   "fill_pct": 39.0,
+   "discrim": 9.4,
+   "corr_total": 0.258
   },
   {
    "key": "s5",
    "name": "題材",
    "weight": 15,
-   "mean": 7.64,
+   "mean": 7.63,
    "fill_pct": 50.9,
-   "discrim": 19.1,
-   "corr_total": 0.211
+   "discrim": 18.9,
+   "corr_total": 0.315
   },
   {
    "key": "s6",
@@ -55,7 +55,7 @@
    "mean": 11.72,
    "fill_pct": 78.2,
    "discrim": 14.1,
-   "corr_total": 0.341
+   "corr_total": 0.281
   }
  ],
  "note": "基於今日入選股。fill%=平均佔滿分比、區分度=分數離散程度(高=在拉開排名)、corr=與總分相關。權重是否該調,需對照回測『面向預測力』累積後判斷:高權重但低預測力→考慮降;低權重但高預測力→考慮升。"
